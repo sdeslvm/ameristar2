@@ -1,0 +1,7 @@
+// Shared application build settings
+PRODUCT_BUNDLE_IDENTIFIER = com.ameristarp.power
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+PRODUCT_NAME = AmeristarPower
+INFOPLIST_KEY_CFBundleName = AmeristarPower
+INFOPLIST_KEY_CFBundleDisplayName = AmeristarPower
